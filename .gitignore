@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+ciktilar/*
+!ciktilar/.gitkeep
+.ipynb_checkpoints/
+.DS_Store
+.vscode/
+.idea/
