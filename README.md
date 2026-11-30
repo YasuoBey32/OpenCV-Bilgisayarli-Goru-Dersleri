@@ -2,7 +2,7 @@
 
 Python ve OpenCV ile adım adım ilerleyen bilgisayarlı görü uygulamaları. Her ders tek bir dosya ve bir öncekinin üzerine yeni bir kavram ekliyor: kurulum kontrolünden başlayıp kamera, geometrik işlemler, canlı filigran ve video kaydına, oradan da **yüz algılama** ve **renk takibine** kadar gidiyor.
 
-![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green) ![NumPy](https://img.shields.io/badge/NumPy-orange) ![Lisans](https://img.shields.io/badge/Lisans-MIT-lightgrey)
+[![CI](https://github.com/YasuoBey32/OpenCV-Bilgisayarli-Goru-Dersleri/actions/workflows/ci.yml/badge.svg)](https://github.com/YasuoBey32/OpenCV-Bilgisayarli-Goru-Dersleri/actions) ![Python](https://img.shields.io/badge/Python-3.10%2B-blue) ![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green) ![NumPy](https://img.shields.io/badge/NumPy-orange) ![Lisans](https://img.shields.io/badge/Lisans-MIT-lightgrey)
 
 ## 📚 Dersler
 
@@ -65,6 +65,7 @@ Kaydedilen kareler ve videolar `ciktilar/` klasörüne yazılır.
 ├── veri/           # isteğe bağlı ornek.jpg / ornek.mp4
 ├── ciktilar/       # üretilen dosyalar (git'e eklenmez)
 ├── docs/           # README görselleri
+├── tests/          # pytest testleri (CI her push’ta çalıştırır)
 └── requirements.txt
 ```
 
